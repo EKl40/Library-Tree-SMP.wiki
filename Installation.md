@@ -3,8 +3,6 @@ First thing required is a component which will host the script files (in JS lang
 1. Download and install a compatible script [host component](./Installation#spider-monkey-panel-smp--jsplitter).
 2. Add a script host panel to your [UI layout](./Installation#smp--jsplitter-ui-layout-and-panel-configuration).
 3. Download and install the script files (as [package](./Installation#as-package-recommended) or [file](./Installation#as-script-file-not-recommended)). 
-4. Add buttons to [toolbar](./Toolbar-Configuration).
-
 ## Spider Monkey Panel (SMP) / JSplitter installation
 **[Spider Monkey Panel](https://theqwertiest.github.io/foo_spider_monkey_panel/) 1.6.1+** or **[JSplitter](https://foobar2000.ru/forum/viewtopic.php?t=6378) 3.6.1.0+ is required.** Scripts are compatible with both components and both may be installed at the same time; check this [page for more info](./SMP-vs-JSplitter-notes).
 
@@ -37,7 +35,7 @@ Click on 'Import' and load the package zip file previously downloaded. Then sele
 
 ![image](https://user-images.githubusercontent.com/83307074/236961773-89e1ac08-f06b-486d-bb84-f9226896d60d.png)
 
-Close all these SMP/JSplitter windows and follow the instructions at the UI. After that you can directly add buttons to the toolbar as explained **[here](./Toolbar-Configuration)**.
+Close all these SMP/JSplitter windows and follow the instructions at the UI.
 
 ## As script file (not recommended)
 Copy all files from the zip into a folder within foobar profile path. For ex: '[profile]\xxx-scripts\'. 
@@ -47,17 +45,11 @@ Copy all files from the zip into a folder within foobar profile path. For ex: '[
 
 If there is no such path, create the required folder and copy the files there. 
 
-Multiple scripts may share some files (specially helpers) so overwrite if asked to do so. Then load the script named ’**infinity_tools.js**’ into a [SMP/JSplitter panel within foobar (as shown above)](./Installation#smp--jsplitter-ui-layout-and-panel-configuration). After that you can directly add buttons to the toolbar as explained **[here](./Toolbar-Configuration)**.
+Multiple scripts may share some files (specially helpers) so overwrite if asked to do so. Then load the script named ’**volume_seekbar.js**’ into a [SMP/JSplitter panel within foobar (as shown above)](./Installation#smp--jsplitter-ui-layout-and-panel-configuration).
 
 ![image](https://github.com/regorxxx/Playlist-Tools-SMP/assets/83307074/dd62b2a5-1cb1-40ee-be8c-bd921e12ac6a)
 
 ## Dependencies
-**Some tools may require additional components**, but they are **optional**:
-- [Playback Statistics](https://www.foobar2000.org/components/view/foo_playcount): Component required to retrieve playback statistics.
-- [Enhanced Playback Statistics](https://www.foobar2000.org/components/view/foo_enhanced_playcount): Component required to retrieve playback statistics.
-
-**There are also optional binaries dependencies, check this [section](./Binaries-usage)**
-
 **Additionally, some fonts are required on the system**: Font Awesome (v4.7.0+), Arial Unicode MS, Segoe UI and Tahoma.
 
 They can be found [here](https://github.com/regorxxx/foobar2000-assets/tree/main/Fonts). Install them by double clicking on the ’.ttf’ files and then selecting the ’install’ option (requires Admin rights).
